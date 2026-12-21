@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-emacs-3d-geometry-shader-theme-directory
 - **Description:** GitHub description is a placeholder; component scope remains unclassified.
-- **Implementation:** Rust crate — 2 source file(s), ~336 LOC
+- **Implementation:** Rust — 3 source file(s), ~346 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
