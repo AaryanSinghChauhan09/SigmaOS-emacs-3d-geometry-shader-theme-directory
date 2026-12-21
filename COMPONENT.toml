@@ -7,7 +7,7 @@ description = "Emacs 3D geometry shader theme directory — SigmaOS component"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emacs-3d-geometry-shader-theme-directory"]
 depends_on = []
 
 [maturity]
