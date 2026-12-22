@@ -4,7 +4,7 @@ Emacs 3D geometry shader theme directory — SigmaOS component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-geometry-shader-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
