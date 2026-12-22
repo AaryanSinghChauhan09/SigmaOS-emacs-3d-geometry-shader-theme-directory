@@ -3,7 +3,7 @@ name = "sigmaos_emacs_3d_geometry_shader_theme_directory"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS emacs-3d-geometry-shader-theme-directory component"
+description = "Emacs 3D geometry shader theme directory — asset-registry scaffold; theme content implementation pending"
 
 [dependencies]
 
