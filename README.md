@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-geometry-shader-theme-directory
 
-- **Description:** Emacs 3D geometry shader theme directory — SigmaOS component
+- **Description:** Emacs 3D geometry shader theme directory — asset-registry scaffold; theme content implementation pending
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~336 non-empty LOC
 - **Tests:** `tests/` present

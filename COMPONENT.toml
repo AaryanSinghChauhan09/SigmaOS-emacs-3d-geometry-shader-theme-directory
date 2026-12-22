@@ -3,7 +3,7 @@ name = "SigmaOS-emacs-3d-geometry-shader-theme-directory"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Emacs 3D geometry shader theme directory — SigmaOS component"
+description = "Emacs 3D geometry shader theme directory — asset-registry scaffold; theme content implementation pending"
 upstream = []
 
 [contract]

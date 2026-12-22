@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-geometry-shader-theme-directory Component Wiki
 
-Emacs 3D geometry shader theme directory — SigmaOS component
+Emacs 3D geometry shader theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
